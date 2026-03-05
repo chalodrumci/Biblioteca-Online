@@ -1,0 +1,62 @@
+.navbar {
+    background-color: var(--surface-color);
+    border-bottom: 1px solid var(--border-color);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: var(--shadow-sm);
+}
+
+.navbar__container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+.navbar__logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--text-main);
+    text-decoration: none;
+}
+
+.navbar__logo span {
+    color: var(--primary);
+}
+
+.navbar__links {
+    display: flex;
+    list-style: none;
+    gap: 1.5rem;
+    align-items: center;
+}
+
+.navbar__link {
+    color: var(--text-muted);
+    font-weight: 500;
+    text-decoration: none;
+    position: relative;
+}
+
+.navbar__link:hover {
+    color: var(--primary);
+}
+
+.navbar__link--rentals {
+    position: relative;
+}
+
+.navbar__badge {
+    background-color: var(--secondary);
+    color: white;
+    font-size: 0.75rem;
+    padding: 0.1rem 0.4rem;
+    border-radius: 999px;
+    position: absolute;
+    top: -8px;
+    right: -15px;
+    font-weight: bold;
+}
